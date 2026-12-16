@@ -12,7 +12,12 @@ Designed as a hardware companion for the [DLS-Weather-Node](https://github.com/D
 ### Front & Back Views
 <p align="center">
   <img src="images/img1.png" alt="PCB Front" height="350">
-  <img src="images/img2.png" alt="PCB Back" height="350">
+  <img src="images/img3.png" alt="PCB Back" height="350">
+</p>
+
+<p align="center">
+  <img src="images/img4.png" alt="PCB Top" height="350">
+  <img src="images/img2.png" alt="PCB Front (angle)" height="350">
 </p>
 
 ---
@@ -31,9 +36,9 @@ Designed as a hardware companion for the [DLS-Weather-Node](https://github.com/D
 
 ### V1
 - **MCU:** ESP32-C3 SuperMini
-- **Sensor:** BME680 module (temperature, humidity, pressure, gas)
+- **Sensor:** BME680 breakout module (temperature, humidity, pressure, gas) on a 6-pin header: VCC, GND, SCL, SDA, SDO, CS — footprint also fits BMP/BME280 modules
 - **I²C Bus:** SDA / SCL
-- **Power:** 5V USB / 3.3V
+- **Power:** 5V USB / 3.3V (VCC / GND pads)
 
 - **Firmware:** [DLS-Weather-Node](https://github.com/Deeplab-Studio/DLS-Weather-Node)
 
@@ -47,7 +52,12 @@ Designed as a hardware companion for the [DLS-Weather-Node](https://github.com/D
 ### V1 Images
 <p align="center">
   <img src="images/version-1/img1.png" alt="PCB V1 Front" height="350">
-  <img src="images/version-1/img2.png" alt="PCB V1 Back" height="350">
+  <img src="images/version-1/img3.png" alt="PCB V1 Back" height="350">
+</p>
+
+<p align="center">
+  <img src="images/version-1/img4.png" alt="PCB V1 Top" height="350">
+  <img src="images/version-1/img2.png" alt="PCB V1 Front (angle)" height="350">
 </p>
 
 ### Schematic (V1)
